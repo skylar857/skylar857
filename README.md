@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://portfolio-orpin-sigma-rch9xzrx60.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Site-0ea5e9?style=flat-square&logo=Vercel&logoColor=white" /></a>
   <a href="https://github.com/skylar857"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white" /></a>
-  <a href="mailto:anirudh@example.com"><img src="https://img.shields.io/badge/Contact-Email-ea4335?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:vanirudh104@gmail.com"><img src="https://img.shields.io/badge/Contact-Email-ea4335?style=flat-square&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
@@ -38,21 +38,22 @@
 
 ## 🚀 Featured Deployments
 
-| Project | Architecture & Description | Stack |
+| Project | Architecture & Description | Stack & Live Link |
 | :--- | :--- | :--- |
-| **[AetherMesh](https://github.com/skylar857/aether-mesh)** | Autonomous decentralized edge-fault recovery grid utilizing real-time LLM inference hot-patches and chaos injection workflows. | Next.js, Tailwind, Nebius, NVIDIA Nemotron |
-| **[Project Trojan](https://github.com/skylar857)** | Specialized cybersecurity defense framework engineered for automated vulnerability assessment. | Python, Node.js, Security Tooling |
-| **[Nemesis & AethelGuard](https://github.com/skylar857)** | Dual cybersecurity automation utilities built with multi-tenant socket scanning and threat logging modules. | Python, TypeScript, Socket API |
+| **AetherMesh** | Autonomous decentralized edge-fault recovery grid utilizing real-time LLM inference hot-patches and chaos injection workflows. | Next.js, Tailwind, Nebius, NVIDIA Nemotron • [Live Demo](https://aether-mesh.vercel.app/) |
+| **SetGhost** | Advanced agentic platform developed for the Google AI Agentic Cinema Hackathon. | Streamlit, Python, Agentic Workflow • [Live Demo](https://setghost-hjz8zkqs9by67kddks3zk8.streamlit.app/) |
+| **Chronos.Ai** | High-performance full-stack web application designed for intelligent time management and analytics. | React, Vercel • [Live Demo](https://chronos-ai-phi.vercel.app/) |
 
 ---
 
-## 🏆 Credentials & Certifications
+## 🏆 Credentials & Hackathons
 
+- **Google AI Agentic Cinema Hackathon** — Built and deployed **SetGhost**.
+- **Nebius x NVIDIA Global AI Hackathon** — Developed and deployed **AetherMesh**.
 - **Security Engineer Learning Path** — TryHackMe *(Jan 2026)*[cite: 1]
 - **DevSecOps Learning Path** — TryHackMe *(Jan 2026)*[cite: 3]
 - **Cyber Security 101 Learning Path** — TryHackMe *(Jul 2025)*[cite: 2]
 - **Python Certification** — [HackerRank](https://www.hackerrank.com/certificates/67549160d81e)
-- **Nebius x NVIDIA Global AI Hackathon** — Designed and deployed production-ready autonomous infrastructure.
 
 ---
 
